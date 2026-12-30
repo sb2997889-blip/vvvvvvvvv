@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pulse.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["LivingEntityRendererMixin", "PlayerListHudMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

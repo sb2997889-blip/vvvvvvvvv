@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"healvisuals","version":"1.0.0","name":"HealVisuals","environment":"*",
+"entrypoints":{"main":["pulse.Badge"],"client":["pulse.Pulse"]},
+"mixins":["healvisuals.mixins.json"],
+"depends":{"minecraft":"1.21.11","fabricloader":">=0.18.1","fabric-api":"*","java":">=21"}}
